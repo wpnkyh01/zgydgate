@@ -61,7 +61,7 @@ DEFAULT_VPNGATE_EXTRA_MIRRORS = (
     "https://raw.githubusercontent.com/rainsstory/vpngate-mirror/main/api/iphone/index.html",
     "https://raw.githubusercontent.com/GeorgeXie2333/vpngate-list-mirror/main/data/vpngate.csv",
 )
-DEFAULT_OPTIMAL_API = "https://tydingyue001.xhdmd.dpdns.org/all.txt"
+DEFAULT_OPTIMAL_API = "https://tydingyue001.xhdmd.dpdns.org/LT.txt"
 
 # 占位符检测：命中任意一个就认为用户还没配置
 PLACEHOLDER_MARKERS = ("你的", "YOUR_", "YOUR-", "example.com", "yourdomain")
